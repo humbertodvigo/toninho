@@ -1,0 +1,16 @@
+- 00:17 Pedro Henrique (São Luís): resposta enviada pelo Antônio pelo card (polos e bonés, colete fora).
+- 00:17 Alpha Moto: resposta enviada pelo Antônio pelo card. Giovanna Raja: o card foi descartado e nada saiu.
+- 08:27 Alessandra Cerávolo (brindes, ORC-B do site): lido o e-mail e os 4 logos, consultados PipeRun (leitura) e site/API; rascunho de resposta preparado para aprovação do Antônio, salvo em /workspace/alessandra-ceravolo/. Nada enviado, nada criado no Gmail/PipeRun/painel.
+- 08:58 Rotina diária: lidas as caixas contato@temgrupo e contato@tempersonalizados desde 09/12 08:54 e o mural/mensagens do Produtos Personalizados. Nenhum pedido novo no perfil; 1 descartado (2.100 caixas, só embalagem; PDF anexo não abriu). Retornos: Pedro Henrique desistiu (órgão não aceita revenda); AeC pede faturamento 30 dias e cadastro; Agariti cobra boneco Uehara 2027. Pendente: decisões do Antônio. Nada enviado nem alterado.
+- 11:24 Floripa Blues Session (loja sob encomenda, camisetas/corta-vento/bonés): li o e-mail e as referências, consultei Studio/site e PipeRun (leitura, sem cadastro); rascunho de resposta preparado para aprovação do Antônio em /workspace/floripa-blues/. Nada enviado nem criado no Gmail/PipeRun/painel.
+- 12:17 Floripa Blues Session: rascunho refeito conforme as decisões do Antônio (camiseta casual x oversized, boné mín. 30 fora do on demand, corta-vento on demand P-GG, loja no nosso site/On Demand, respostas operacionais com fontes); em /workspace/floripa-blues/rascunho-resposta.txt. Nada enviado nem criado no Gmail/PipeRun/painel.
+- 12:21 Floripa Blues Session: resposta enviada pelo Antônio pelo card (com edições dele em prazo, amostra e integração). Aguardando retorno.
+- 16:50 Pró-Dança: rascunho de resposta à negociação de preço (opção sem forro) aguardando envio do Antônio.
+- 17:04 Pró-Dança: resposta sobre preço enviada pelo Antônio pelo card (com edições dele). Aguardando teste e retorno.
+- 17:18 Alpha Moto (seguimento): li a resposta do Bruno, cotei o frete (só cotação) e montei o rascunho com frete, prazo, amostra e grade marcados [CONFIRMAR ANTÔNIO]; em /workspace/alpha-moto/. Aguardando decisão do Antônio. Nada enviado, nada criado no Gmail/PipeRun/painel.
+- 17:22 Alpha Moto: resposta (frete, prazo, amostra, grade) enviada pelo Antônio pelo card, com edições dele. Aguardando retorno.
+17:54 Escola Pitangueiras Pedido 5: deal criado no PipeRun (Qualificado), sem proposta; nada enviado.
+- 18:07 Escola Pitangueiras Pedido 5: pedido salvo no painel e negócio criado no PipeRun; vendedor do painel a corrigir.
+- 18:47 Positivo Kit 2027 (1.300 kits, orçamento novo): rascunho interno com 20 combinações sacola x garrafa, artes extraídas e fotos salvos em /workspace/positivo-kit2027; nada enviado nem criado no PipeRun/painel.
+- 20:59 Escola Pitangueiras Pedido 5: proposta gerada no painel da T&M vinculada ao negócio no PipeRun, sem desconto (desconto fica para o pedido).
+- 21:28 Escola Pitangueiras Pedido 5: pedido criado em rascunho no painel a partir da proposta, com desconto e artes anexadas; aguardando definições do Antônio para fechar.

@@ -1,0 +1,74 @@
+- 08:08 respostas: nada novo; nada enviado. lock liberado.
+- 08:21 respostas: nada novo; nada enviado. lock liberado.
+- 08:28 respostas: nada novo; nada enviado. lock liberado.
+- 08:35 respostas: nada novo; nada enviado. lock liberado.
+- 08:50 lara: cobrei a Juliana (Porto Nacional) dos boletos 323/2 e 323/3, a pedido do Antônio. Pendente: pagamento/resposta.
+- 08:50 lara: cobrei a Larissa (Valente/São Fidélis) dos boletos 336/2 e 315/3, a pedido do Antônio. Pendente: pagamento/resposta.
+- 09:01 respostas: nada novo (Lari RJ e Juliana Porto Nacional: última msg é nossa, boletos 08:50); nada enviado. lock liberado.
+- 09:07 respostas: nada novo; nada enviado. lock liberado.
+- 09:11 respostas: nada novo; nada enviado. lock liberado.
+09:25 E-mail lojadawizard: verificado, nada novo.
+- 09:26 respostas: nada novo; nada enviado. lock liberado.
+- 09:40 respostas: nada novo; nada enviado. lock liberado.
+- 09:48 respostas: nada novo; nada enviado. lock liberado.
+- 10:00 respostas: nada novo; nada enviado. lock liberado.
+- 10:05 respostas: nada novo; nada enviado. lock liberado.
+- 10:12 respostas: nada novo; nada enviado. lock liberado.
+- 10:23 respostas: nada novo; nada enviado. lock liberado.
+- 10:31 respostas: nada novo; nada enviado. lock liberado.
+- 10:44 respostas: nada novo; nada enviado. lock liberado.
+- 10:57 respostas: nada novo; nada enviado. lock liberado.
+- 11:12 respostas: nada novo; nada enviado. lock liberado.
+- 11:16 lara: avisei a Juliana (Porto Nacional), a pedido do Antônio, que sem retorno o caso dos boletos 323 vai para a Pearson. Pendente: resposta.
+- 11:17 lara: avisei a Larissa (Valente/São Fidélis), a pedido do Antônio, que sem retorno o caso dos boletos 336/315 vai para a Pearson. Pendente: resposta.
+- 11:19 respostas: Juliana (Porto Nacional) e Larissa (RJ) responderam ao aviso da Pearson (cobrança — não respondi). aviso enviado: retorno Juliana 323 e Larissa 336/315. lock liberado.
+- 11:28 respostas: Larissa (RJ) mandou foto 11:20, parece comprovante dos boletos 336/315 (não respondi, cobrança). aviso enviado: foto/comprovante Larissa. Juliana sem novidade. lock liberado.
+- 11:38 respostas: nada novo (Lari/Juliana já avisadas); nada enviado. lock liberado.
+- 11:45 respostas: nada novo; nada enviado. lock liberado.
+- 11:49 lara: agradeci a Larissa (Valente/São Fidélis) pelo pagamento de 336/2 e 315/3 e mandei o boleto 336/3 ([valor]), a pedido do Antônio. Pendente: pagamento da 336/3.
+- 11:51 lara: lembrei a Elisa (Araxá) do pagamento do pedido 616, com o link, a pedido do Antônio. Pendente: pagamento.
+- 11:58 respostas: nada novo recebido (Lari RJ e Elisa Araxá: última msg nossa 11:49/11:51); nada enviado. lock liberado.
+- 12:03 respostas: nada novo recebido desde 11:45 (Elisa/Lari: última msg nossa 11:51/11:49; Juliana 11:18 já avisada); nada enviado. lock liberado.
+- 12:29 respostas: novo contato +55 16 (12:05-12:07) avisou que recebeu o pedido anterior ok e fez novo pedido B2B-20261210-V9DFW6, pede link Pix (não respondi: link de pagamento depende do Antônio). aviso enviado: link Pix B2B-20261210-V9DFW6. lock liberado.
+- 12:32 respostas: nada novo desde 12:08 (+55 16 B2B-20261210-V9DFW6 já avisado, aguardando link do Antônio); nada enviado. lock liberado.
+- 12:51 respostas: nada novo desde 12:30; o +55 16 do B2B-20261210-V9DFW6 agora aparece salvo como Ana Ferreira - WIZARD PIRAJU (já avisado, aguardando link). nada enviado. lock liberado.
+- 12:58 respostas: nada novo desde 12:45; nada enviado. lock liberado.
+- 13:04 respostas: nada novo desde 12:55; nada enviado. lock liberado.
+- 13:13 respostas: nada novo desde 13:00; nada enviado. lock liberado.
+- 13:30 respostas: nada novo desde 13:10; nada enviado. lock liberado.
+- 13:43 respostas: nada novo desde 13:25; nada enviado. lock liberado.
+- 14:01 respostas: nada novo desde 13:40; nada enviado. lock liberado.
+- 14:07 respostas: nada novo desde 13:55 (Piraju B2B-20261210-V9DFW6 já avisado); nada enviado. lock liberado.
+- 14:18 respostas: nada novo desde 14:05; nada enviado. lock liberado.
+- 14:37 respostas: nada novo desde 14:10; nada enviado. lock liberado.
+- 14:46 respostas: nada novo desde 14:30 (WhatsApp Web mostrou 'Conectando' e timeout de rede; lista talvez defasada); nada enviado. lock liberado.
+- 14:52 respostas: nada novo desde 14:25 (conexão OK); nada enviado. lock liberado.
+- 15:04 respostas: nada novo desde 14:45; nada enviado. lock liberado.
+- 15:18 respostas: nada novo desde 15:00; nada enviado. lock liberado.
+- 15:23 respostas: nada novo desde 15:10; nada enviado. lock liberado.
+- 15:32 respostas: Jordana (Nova Araçá) mandou áudio de 1:00 às 15:25 (não dá para ouvir; não respondi). aviso enviado: áudio Jordana Nova Araçá 15:25. lock liberado.
+- 15:50 respostas: nada novo desde 15:26 (áudio Jordana 15:25 já avisado); nada enviado. lock liberado.
+- 15:58 respostas: nada novo desde 15:45; nada enviado. lock liberado.
+- 16:02 respostas: nada novo desde 15:45 (último: áudio Jordana 15:25 já avisado); nada enviado. lock liberado.
+- 16:19 respostas: nada novo desde 16:00 (áudio Jordana 15:25 já avisado); nada enviado. lock liberado.
+- 16:23 respostas: nada novo desde 16:15; nada enviado. lock liberado.
+- 16:34 respostas: nada novo desde 16:20; nada enviado. lock liberado.
+- 16:47 respostas: nada novo desde 16:30; nada enviado. lock liberado.
+- 17:00 respostas: nada novo desde 16:40; nada enviado. lock liberado.
+- 17:17 respostas: aba do WhatsApp estava fechada (about:blank); reaberta logada sem QR. nada novo desde 16:55; nada enviado. lock liberado.
+- 17:23 respostas: nada novo desde 17:10; nada enviado. lock liberado.
+- 17:46 respostas: nada novo desde 17:10; nada enviado. lock liberado.
+- 17:52 respostas: nada novo desde 17:40; nada enviado. lock liberado.
+- 18:06 respostas: nada novo desde 17:40 (áudio Jordana 15:25 já avisado); nada enviado. lock liberado.
+18:19 Respondi que não temos borracha da Wizard à conversa [tel] (sem rótulo grok); nada pendente.
+- 18:27 lara: relatório leads campanha e-mail Black da Wizard: 0 chegadas hoje (conversas do dia: Camobi borracha, Jordana, Piraju, Elisa, Lari, Juliana; nenhuma com a frase). Semana segue zero, sem aviso. CSV inalterado. Lock liberado. Pendente: nenhum.
+- 18:30 respostas: Camobi ([tel]) respondeu 'ok, obrigada' às 18:23 à nossa msg das 18:19 (sem borracha) — não precisa resposta; nada enviado. lock liberado.
+- 18:35 respostas: nada novo desde 18:23; nada enviado. lock liberado.
+- 18:43 respostas: nada novo desde 18:23; nada enviado. lock liberado.
+- 18:54 respostas: nada novo desde 18:23; nada enviado. lock liberado.
+- 19:10 respostas: nada novo desde 18:23; nada enviado. lock liberado.
+- 19:18 respostas: nada novo desde 18:23; nada enviado. lock liberado.
+- 19:23 respostas: nada novo desde 18:23; nada enviado. lock liberado.
+- 19:38 respostas: nada novo desde 18:23; nada enviado. resumo do dia enviado ao Antônio. lock liberado.
+- 19:49 respostas: nada novo desde 18:23; nada enviado. lock liberado.
+- 19:56 respostas: nada novo desde 18:23; nada enviado. lock liberado.

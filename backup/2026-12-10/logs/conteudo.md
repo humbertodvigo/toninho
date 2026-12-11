@@ -1,0 +1,1 @@
+- 08:50 | Curadoria diária: rodada 35 (10/12) lida; 3 pautas em plano_v2/pautas_curadas.md (carrossel 3 aéreas trocando uniforme com Southwest + vídeo; Coca-Cola Promo Pratos até 24/12; Pacco x Swarovski como apoio). Plano não alterado. Aguardando o Antônio decidir se alguma entra no plano.
