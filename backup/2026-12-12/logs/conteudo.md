@@ -1,0 +1,1 @@
+- 08:51 Curadoria diária: sem arquivos novos do Pesquisador desde 10/12; nenhuma pauta nova registrada em pautas_curadas.md. Pendente: nada novo (pautas Coca-Cola Pratos e aéreas seguem aguardando decisão do Antônio).
