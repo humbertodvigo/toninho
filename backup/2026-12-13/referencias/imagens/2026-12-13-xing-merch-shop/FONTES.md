@@ -1,0 +1,1 @@
+- `XING_Merch.6cc66642.png` · 1200x630px · [origem](https://corporate.xing.com/_default_upload_bucket/56630/image-thumb__56630__sharing_image/XING_Merch.6cc66642.png) · XING Newsroom (09/12/2026)

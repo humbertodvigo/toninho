@@ -1,0 +1,1 @@
+- `staff_performance.jpg` · 1200x676px · [origem](https://dam.mediacorp.sg/image/upload/s--g2xrsvNL--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/8world/images/2026/12/12/staff_performance.jpg?itok=wExopuwt) · Facebook/Tower Transit Singapore via 8world (12/12/2026)

@@ -1,0 +1,1 @@
+- `paixao-coty-casa-paixao-pop-up-shopping-eldorado.jpg` · 1600x900px · [origem](https://livemarketing.com.br/wp-content/uploads/2026/12/paixao-coty-casa-paixao-pop-up-shopping-eldorado.jpg) · Divulgação/Coty via Live MKT News (11/12/2026)

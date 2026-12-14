@@ -1,0 +1,1 @@
+- `JakeTregoFilm.png` · 1521x574px · [origem](https://www.apparelist.com/wp-content/uploads/2026/12/JakeTregoFilm.png) · Imperial via Apparelist (11/12/2026)

@@ -1,0 +1,1 @@
+- 08:49 Curadoria diária (rodada 36, 13/12): 3 pautas registradas em pautas_curadas.md: Havan + Globo presente de fim de ano (urgente, reforço do post 21 de 23/12), XING loja de merch (apoio post 32), Tower Transit uniforme com feedback da equipe (apoio carrossel aéreas). Pendente: aprovação do Antônio; plano não alterado.

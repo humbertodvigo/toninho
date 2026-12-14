@@ -1,0 +1,1 @@
+- `colecao_afeto_jhenny_keller_mesa_posta_carrossel_01_1f13a15fcc.png` · 500x625px · [origem](https://prd-assets-portal.tramontina.com/colecao_afeto_jhenny_keller_mesa_posta_carrossel_01_1f13a15fcc.png) · Tangram/Tramontina (10/12/2026)

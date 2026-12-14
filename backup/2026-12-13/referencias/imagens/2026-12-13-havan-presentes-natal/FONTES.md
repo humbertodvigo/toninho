@@ -1,0 +1,1 @@
+- `luciano-hang-natal-havan.webp` · 1280x720px · [origem](https://portal6.com.br/wp-content/uploads/2026/12/luciano-hang-natal-havan.webp) · Reprodução via Portal 6 (10/12/2026)
