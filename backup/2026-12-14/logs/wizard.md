@@ -1,0 +1,64 @@
+- 08:02 respostas: WhatsApp Web deslogado (tela QR), nada lido nem enviado. lock liberado.
+- 08:12 etiquetas Melhor Envio: WhatsApp Web deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. lock liberado.
+- 08:12 respostas: WhatsApp Web ainda deslogado (QR). rotina pausada. nada lido nem enviado.
+- 08:15 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02.
+- 08:30 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02.
+- 08:39 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02.
+- 08:45 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02.
+- 08:57 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02.
+- 09:09 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02.
+- 09:18 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02.
+- 09:25 e-mail lojadawizard: verificado desde 11/12 17:20; so aviso automatico do Google Play (13/12), ignorado; nada relevante a reportar.
+- 09:28 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 09:33 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 09:45 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 09:53 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 10:09 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 10:14 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 10:25 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 10:37 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 10:46 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 11:02 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+11:24 rotina etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; Antonio ja avisado 08:02, nao reavisado. Pendente: login do WhatsApp.
+11:31 rotina etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; Antonio ja avisado 08:02, nao reavisado. Pendente: login do WhatsApp.
+ - 11:36 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 11:47 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 11:55 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 12:07 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo. lock liberado.
+- 12:24 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+12:30 etiquetas Melhor Envio: WhatsApp Web deslogado (QR), grupo Envios wizard nao lido; Antonio ja avisado 08:02; pendente login WhatsApp
+- 12:34 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 12:51 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 12:55 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 13:06 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 13:15 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 13:22 e-mail lojadawizard: verificado desde 09:25; nada novo (so aviso automatico Google Play 13/12 ja visto); nada a reportar.
+- 13:25 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 13:37 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 13:45 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 14:00 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 14:03 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 14:14 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 14:28 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 14:37 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 14:45 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 14:59 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 15:03 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 15:12 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 15:25 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 15:34 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 15:45 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 16:10 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 16:15 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 16:40 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo. lock liberado.
+- 16:44 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 16:54 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 17:04 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+17:12 etiquetas Melhor Envio: WhatsApp Web ainda na tela QR; grupo Envios wizard não lido; Antônio já avisado 08:02. Pendente: relogar WhatsApp.
+17:26 etiquetas Melhor Envio: WhatsApp Web ainda na tela QR; grupo Envios wizard não lido; Antônio já avisado 08:02. Pendente: relogar WhatsApp.
+- 17:40 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 17:45 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 17:57 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 18:07 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 18:15 etiquetas Melhor Envio: WhatsApp Web ainda deslogado (QR), grupo Envios wizard nao lido; nada feito. Antonio ja avisado 08:02. Nao avisar de novo.
+- 18:20 relatório leads: não feito, WhatsApp Web deslogado (QR) desde 08:02; não dá pra afirmar zero. Pendente: Antônio reconectar.

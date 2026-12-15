@@ -1,0 +1,3 @@
+- 08:31 Rodada LinkedIn diária (posts uniformes/brindes, janela desde 11/12): nenhum item do grupo A e nenhum pedido de fornecedor; 3 sinais (Unimed Recife e WCM com SIPAT realizada, relacionamento 2027; Aena Brasil com integração RH); links não capturados. Arquivo referencias/posts-linkedin-diario/2026-12-14.md. Pendente: entrega ao Hunter.
+- 08:31 Rodada LinkedIn 14/12 repassada ao Hunter (sem prioridade, sem grupo A; links não capturados). Sem pendências.
+- 09:24 Rotina quinzenal compradores de saldos: 8 compradores/canais novos (SC, PR, SP) gravados na LISTA-GERAL (nºs 75-82); resumo enviado ao Antônio; ninguém contatado.

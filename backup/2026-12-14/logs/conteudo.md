@@ -1,0 +1,1 @@
+- 08:51 Curadoria diária: sem rodada nova do Pesquisador. Só a varredura de posts de 14/12 (sinais SIPAT/Aena, sem pauta forte). Anotado o dado Pluxee (49% sem presente) como possível reforço do post 21, que depende de achar a fonte. Sem aviso ao Antônio. Plano não alterado.
