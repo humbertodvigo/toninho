@@ -1,0 +1,4 @@
+- 09:23 e-mail lojadawizard: verificado desde 14/12 17:25; nada novo (so aviso automatico Google Play 13/12 ja visto); nada a reportar.
+- 13:22 e-mail lojadawizard: verificado desde 15/12 09:23; nada novo (busca desde 14/12 vazia); nada a reportar.
+- 17:18 e-mail lojadawizard: verificado desde 15/12 13:22; nada novo (busca desde 14/12 vazia); nada a reportar.
+- 18:21 relatório leads: não feito, WhatsApp Web ainda na tela do QR (14 e 15/12 sem leitura); Antônio já avisado em 14/12. Pendente: reconectar.

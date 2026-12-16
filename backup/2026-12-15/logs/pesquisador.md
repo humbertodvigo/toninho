@@ -1,0 +1,2 @@
+- 08:32 Rodada diária de posts do LinkedIn (uniformes/brindes) salva em referencias/posts-linkedin-diario/2026-12-15.md: 1 item no grupo A (comprador de brindes e eventos, Umuarama), 5 sinais de compra, nenhum pedido de fornecedor. Pendente: enviar ao Hunter para sugestão de abordagem e aprovação do Antônio.
+- 08:33 Rodada LinkedIn 15/12 repassada ao Hunter com prioridade (1 item no grupo A: comprador sênior de marketing/eventos/brindes; 4 sinais de relacionamento 2027). Aguardando sugestão de abordagem do Hunter para aprovação do Antônio.

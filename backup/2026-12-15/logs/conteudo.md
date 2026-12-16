@@ -1,0 +1,2 @@
+- 08:35 Revisei o tom do comentário do Hunter no post de balanço de 2026 de um comprador da Umuarama Concessionárias (sem citar a T&M e sem oferta) e devolvi ao Hunter. Nada pendente comigo.
+- 08:54 Curadoria diária: sem rodada nova do Pesquisador (só a varredura de posts de 15/12, com sinais de prospecção). Nenhuma pauta nova forte, registrado em plano_v2/pautas_curadas.md. Segue pendente com o Antônio: pauta urgente Havan/Globo para o post 21 (até o Natal).
