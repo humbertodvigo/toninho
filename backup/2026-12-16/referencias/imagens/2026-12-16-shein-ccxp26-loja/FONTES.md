@@ -1,0 +1,1 @@
+- `SHEIN_CCXP2026_dia1_06.jpg` · 1200x675px · [origem](https://www.jwave.com.br/wp-content/uploads/2026/12/SHEIN_CCXP2026_dia1_06.jpg) · Divulgação/SHEIN via JWave

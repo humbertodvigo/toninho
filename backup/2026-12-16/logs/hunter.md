@@ -1,0 +1,21 @@
+- 00:27 Lista de quem aceitou conexão montada para oferecer apresentação/catálogo por e-mail (pedido do Antônio): 81 aceites (20/10 a 15/12), 55 elegíveis (30 já receberam mensagem depois do aceite, marcados), 26 excluídos. Rascunhos em textos/oferta_apresentacao_2026-12-16.md. Nada enviado; pendente aprovação do Antônio para lista e textos.
+- 08:40 Rodada LinkedIn do Pesquisador 16/12: item do grupo A (Growth Marketing da Remuner) descartado, perfil internacional (Barcelona) e link do post apontava para outra publicacao. Sem sugestao de abordagem; nada enviado, comentado ou conectado. Usina Alta Mogiana fica so como sinal 2027.
+08:51 Convite com nota enviado a Fernanda Siqueira Ferreira (Grupo GPS) via LinkedIn; Pendente confirmado; nada pendente.
+- 08:54 Fluxo A (exec 8:37): 2 convites com nota (Decisores CONARH), dia 2/20. 2 aceites novos registrados, ja com mensagem do lado do Antonio; nada enviado a eles. Sem resposta nova. Pedido de apresentacao (A) nao enviado (lista de oferta aos aceites aguarda aprovacao). Filas restantes: Decisores 26, Brazil Promotion 187.
+- 09:55 Leitura somente do perfil LinkedIn Cristiane Uzan (Gerente de RH Powersafe desde nov/2016, 2º grau); nenhuma ação enviada; pendente: decisão do Antônio
+- 09:57 Fluxo A (exec 9:37): 2 convites com nota (Decisores Tecnoshow), dia 4/20. 3 perfis aptos nao convidados porque o dialogo de Conectar nao abriu ou nao havia botao Conectar; seguem a pesquisar. 1 pulado por cargo atual fora do filtro. Sem incidente. Filas restantes: Decisores 23, Brazil Promotion 187.
+- 10:27 Respostas da prospecção: caixa do LinkedIn conferida. Sem resposta nova de contatos da prospecção. Nada enviado.
+- 10:44 Fluxo A (exec 10:37): 2 convites com nota (Decisores Tecnoshow), dia 6/20. Sem varredura nesta execucao. Sem incidente. Filas restantes registradas no progresso.
+- 11:53 Fluxo A (exec 11:37): 2 convites com nota (Decisores Tecnoshow), dia 8/20. 3 descartes na fila Decisores (empresa atual diferente; 2 perfis institucionais sem nome). Sem varredura. Sem incidente.
+- 12:52 Fluxo A (exec 12:37): 2 convites com nota (Decisores), dia 10/20. 1 perfil pulado (cargo misto com vendas). Varredura: 1 aceite novo (Tecnoshow), sem resposta nova de prospeccao; nada enviado alem dos convites. Sem incidente.
+13:41 - Leitura (somente leitura) do perfil LinkedIn de Frederico Moura: 3º grau, botões Enviar mensagem/Seguir, sem convite. Pendente: nada.
+13:49 Leitura de perfil LinkedIn thiago-fernandes-984848226 (Thiago Fernandes, Gerente Exec. Marketing RedeMAIS RN, 2º grau) — nada enviado.
+- 13:55 Fluxo A (exec 13:37): 2 convites com nota (Decisores), dia 12/20. 1 descarte na fila Decisores (cargo atual nao confirmado). Sem varredura. Sem incidente.
+14:45 Convite com nota enviado a Aparecida Roseli de Lima Rocha (IACO Agrícola) via menu do cabeçalho; Pendente confirmado. Pendente: aguardar aceite.
+- 14:45 Fluxo A (exec 14:37): 2 convites com nota (Decisores CONARH), dia 14/20. 1 perfil pulado (cargo DP, confianca media). Sem varredura. Sem incidente.
+- 15:45 Fluxo A (exec 15:37): 2 convites com nota (Decisores), dia 16/20. Sem varredura. Sem incidente. Filas restantes: Decisores 5, Brazil Promotion 187.
+16:51 Varredura só leitura LinkedIn (conexões + mensagens): sem novas respostas de prospecção desde 12:52; nova msg de vendedora de recrutamento (vaga) ignorada; pendente: nada
+- 16:51 Fluxo A (exec 16:37): 2 convites com nota (1 Decisores CONARH, 1 Brazil Promotion), dia 18/20. 2 perfis pulados (perfil duvidoso, confianca media). Varredura: sem aceite novo e sem resposta nova de prospeccao. Sem incidente. Filas restantes: Decisores 2, Brazil Promotion 186.
+17:29 Rotina Respostas da prospecção: caixa do LinkedIn conferida (só leitura); sem resposta nova de contatos da prospecção; nada enviado. Pendente: Bruna Ramos (Maxloader) segue aguardando decisão do Antônio.
+- 17:50 Fluxo A (exec 17:37): 2 convites com nota (Brazil Promotion), dia 20/20. Sem varredura. Sem incidente. Filas restantes: Decisores 2, Brazil Promotion 184.
+- 18:46 Fluxo A (exec 18:37, ultima do dia): meta ja atingida, 20/20 convites; nenhum envio nesta execucao. Sem incidente. Filas restantes: Decisores 2, Brazil Promotion 184. Resumo do dia entregue.

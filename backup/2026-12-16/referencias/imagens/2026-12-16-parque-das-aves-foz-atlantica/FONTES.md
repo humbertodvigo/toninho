@@ -1,0 +1,1 @@
+- `006.png` · 1440x1080px · [origem](https://hojepr.com/wp-content/uploads/2026/12/006.png) · Divulgação/fog via HojePR
