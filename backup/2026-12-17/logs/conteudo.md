@@ -1,0 +1,1 @@
+- 08:50 Curadoria diária: sem arquivos novos do Pesquisador desde 16/12; nada escolhido. Registro em plano_v2/pautas_curadas.md. Pendente de aprovação do Antônio: pautas anteriores (Havan/Globo urgente até o Natal).

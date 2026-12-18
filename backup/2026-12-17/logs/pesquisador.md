@@ -1,0 +1,2 @@
+- 08:31 Rodada diária de posts do LinkedIn (Hunter) NÃO feita: LinkedIn deslogado no navegador do box (redireciona para login). Pendente: Antônio entrar no LinkedIn no box; nada enviado ao Hunter.
+- 08:32 Rodada LinkedIn 17/12 nao rodou (LinkedIn deslogado no box); perguntei ao Gerente se tem o acesso. Rotina ajustada: grupo A so com autores no Brasil e links conferidos (retorno do Hunter sobre Remuner/Barcelona e link errado em 16/12).
