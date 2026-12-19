@@ -1,0 +1,5 @@
+Leitura leads campanha de e-mail (Black da Wizard) — 2026-12-18 18:35 BRT
+Resultado: 0 leads recebidos hoje (18/12/2026).
+- Busca "Black da Wizard": apenas mensagens enviadas por nós (27/11 a 02/12/2026), nenhuma recebida hoje.
+- Topo da lista "Tudo": conversas mais recentes são de ontem (17/12/2026), nenhuma atividade hoje.
+CSV /workspace/relatorios/leads_campanha_email.csv inalterado. Aviso silencioso (zero da semana já avisado em 17/12).
