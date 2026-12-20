@@ -1,0 +1,1 @@
+- `472bc744c50d55efb981580cb709427a_XL.jpg` · 750x536px · [origem](https://italiabsolutely.com/media/k2/items/cache/472bc744c50d55efb981580cb709427a_XL.jpg) · ItaliAbsolutely (21/09/2026) — https://italiabsolutely.com/news/hospitality/new-uniforms-for-ita-airways-in-2027-designed-by-staff-members
