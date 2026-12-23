@@ -1,0 +1,1 @@
+- `439333-b24c536c84.jpg` · 1200x600px · [origem](https://marketeer.b-cdn.net/wp-content/uploads/nc-discover/439333-b24c536c84.jpg) · Marketeer (21/12/2026) — https://marketeer.sapo.pt/gandaia-volta-a-vestir-a-cervejaria-ramiro-com-uma-t-shirt-inspirada-nas-universidades-norte-americanas/

@@ -1,0 +1,1 @@
+- `adobestock_festa-corportativa_widelg.jpeg` · 800x450px · [origem](https://viva.com.br/media/_versions/2026/12/adobestock_festa-corportativa_widelg.jpeg) · VIVA (16/12/2026) — https://viva.com.br/carreira-e-educacao/maioria-prefere-receber-bonus-de-fim-de-ano-a-ter-uma-festa-da-firma.html
