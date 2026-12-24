@@ -1,0 +1,5 @@
+- 08:18 BRT | Crooked Monkey (Hats Brazil) | Nova resposta sobre amostra pronta lida e rascunho preparado para aprovação.
+- 08:49 BRT | Revisão diária | contato@ das duas caixas e Produtos Personalizados revisados (mural e mensagens sem pedido novo); Flut (camisetas básicas) com sugestão pronta, Evolution Brindes e Crooked Monkey seguem pendentes, Grupo Pedreiro já respondido; nada enviado nem alterado, aguardando aprovação do Antônio
+- 08:55 BRT | Flut (Aline) | Pedido novo de camisetas básicas lido e rascunho preparado para aprovação; custo de etiqueta própria em aberto.
+- 14:21 BRT | Flut | Orçamento de camisetas básicas enviado pelo Antônio; aguardando retorno da cliente.
+- 16:28 BRT | Crooked Monkey (Hats Brazil) | Nova resposta com endereço de amostra e fotos do boné esportivo lida; rascunho atualizado para aprovação.

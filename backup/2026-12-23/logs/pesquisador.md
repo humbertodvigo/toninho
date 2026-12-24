@@ -1,0 +1,3 @@
+08:30 LinkedIn (só leitura): busca de posts 22-23/12 sobre uniformes/brindes/kits/lojas; nenhum pedido de fornecedor; candidatos Corps Siderurgia, Grupo São Vicente, CNL, Neto Lanches
+- 08:44 Rodada LinkedIn 23/12 salva em /workspace/referencias/posts-linkedin-diario/2026-12-23.md: 0 pedidos de fornecedor no BR; 3 Grupo A conferidos (Tatiana Faveret Barcellos/Granado, Débora Luciano/Itamaraty Contabilidade, Sibele Simão/Corps Siderurgia); sinais: CNL, Grupo São Vicente, Espírito Santo Saneamento. Pendente: entrega ao Bot - Hunter pelo parent.
+- 08:45 Rodada diária do LinkedIn 23/12 (2026-12-23.md, 3 itens no Grupo A) entregue com prioridade ao Bot - Hunter; nenhuma pendência.
