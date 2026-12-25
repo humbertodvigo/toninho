@@ -1,0 +1,2 @@
+08:27 LinkedIn (somente leitura): 24 termos buscados (past-24h/past-week, Mais recentes); 0 pedidos explícitos de fornecedor; candidatos: Silvia Bauer/Termolar, FIBRAV, Giovani Cruz, Florência Lopes; vários kits natalinos. Links via Copiar link (lnkd.in).
+- 08:41 LinkedIn diário (somente leitura): rodada concluída e links conferidos; 0 pedidos de fornecedor, 4 posts no grupo A, 7 sinais de compra (relacionamento 2027). Arquivo posts-linkedin-diario/2026-12-24.md. Pendente: sugestões do Hunter para aprovação do Antônio.
