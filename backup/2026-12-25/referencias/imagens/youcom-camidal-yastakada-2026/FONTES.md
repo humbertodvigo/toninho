@@ -1,0 +1,1 @@
+- `you_com_collab_cami_dal_yas_takada_divulgacao.webp` · 631x367px · [origem](https://mercadoeconsumo.com.br/wp-content/uploads/2026/12/you_com_collab_cami_dal_yas_takada_divulgacao.webp) · https://mercadoeconsumo.com.br/24/12/2026/ecommerce/youcom-transforma-collab-com-influenciadoras-em-estrategia-de-live-commerce/

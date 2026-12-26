@@ -1,0 +1,2 @@
+- `karsten-mega-da-virada-colaboradores-hd.jpg` · 1600x1066px · [origem](https://livemarketing.com.br/wp-content/uploads/2026/12/karsten-mega-da-virada-colaboradores-hd.jpg) · https://livemarketing.com.br/karsten-mega-da-virada-colaboradores-2026
+- `karsten-mega-da-virada-colaboradores-2026-2-1024x682.jpg` · 1024x682px · [origem](https://livemarketing.com.br/wp-content/uploads/2026/12/karsten-mega-da-virada-colaboradores-2026-2-1024x682.jpg) · https://livemarketing.com.br/karsten-mega-da-virada-colaboradores-2026

@@ -1,0 +1,3 @@
+- `1.jpg` · 1600x1066px · [origem](https://www.snaptaste.com/wp-content/uploads/2026/12/1.jpg) · https://www.snaptaste.com/kith-treats-x-mms-collection-drops-december-19-with-exclusive-apparel-and-holiday-desserts/
+- `2.jpg` · 1200x1600px · [origem](https://www.snaptaste.com/wp-content/uploads/2026/12/2.jpg) · https://www.snaptaste.com/kith-treats-x-mms-collection-drops-december-19-with-exclusive-apparel-and-holiday-desserts/
+- `4.jpg` · 1200x1600px · [origem](https://www.snaptaste.com/wp-content/uploads/2026/12/4.jpg) · https://www.snaptaste.com/kith-treats-x-mms-collection-drops-december-19-with-exclusive-apparel-and-holiday-desserts/

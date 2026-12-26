@@ -1,0 +1,1 @@
+- `PSI_2027_Vis_ma.jpg` · 1100x620px · [origem](https://psi-network.de/content/uploads/2026/07/PSI_2027_Vis_ma.jpg) · https://psi-network.de/en/2026/10/12/a-new-city-a-fresh-start-psi-is-set-to-take-off-in-cologne-in-2027/
