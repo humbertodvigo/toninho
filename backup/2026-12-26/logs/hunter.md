@@ -1,0 +1,5 @@
+08:39 Mensagem de oferta de apresentação enviada (1x) a uma conexão no LinkedIn às 08:39; aguardando o e-mail dela.
+08:40 Fluxo A (exec 08:37 sabado): 0 convites; filas sem candidato elegivel (uma fila de empresa resta 2, ambos 3o contato da empresa). Varredura de aceites feita: sem aceite novo de prospeccao e sem resposta nova. 2 ofertas de apresentacao enviadas. Pendente: proxima execucao 10:37.
+10:32 Rotina Respostas da prospeccao (10:29): caixa do LinkedIn conferida (somente leitura). Nenhuma resposta nova de prospeccao. Nada enviado, nada a avisar.
+10:40 Fluxo A (exec 10:37 sabado): 0 convites; filas sem candidato elegivel (uma fila de empresa resta 2, ambos 3o contato da empresa). 2 ofertas de apresentacao enviadas. Ofertas do dia: 4. Pendentes na fila da oferta: 17. Sem resposta nova que precise de decisao. Ultima execucao do sabado: resumo diario.
+10:40 Resumo do Fluxo A de sábado 26/12 entregue ao Antônio: 0 convites, 4 ofertas de apresentação, 17 pendentes na fila da oferta, sem resposta nova e sem incidente. Pendente: ok das abordagens de 24/12 e 25/12.

@@ -1,0 +1,1 @@
+- 08:54 | Curadoria diária das pesquisas: sem arquivo novo do Bot - Pesquisador desde a rodada 40 (25/12), já curada; nenhuma pauta nova registrada, plano não alterado, Antônio não avisado | Pendente: ler a varredura diária de 26/12 na próxima curadoria, se sair
