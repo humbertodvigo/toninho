@@ -1,0 +1,2 @@
+- `sao-silvestre-produtos-licenciados-netshoes-osklen-asics-2026.jpg` · 1600x900px · [origem](https://livemarketing.com.br/wp-content/uploads/2026/12/sao-silvestre-produtos-licenciados-netshoes-osklen-asics-2026.jpg) · Live Marketing
+- `sao_silvestre_divulgacao.webp` · 1600x1068px · [origem](https://mercadoeconsumo.com.br/wp-content/uploads/2026/12/sao_silvestre_divulgacao.webp) · Live Marketing

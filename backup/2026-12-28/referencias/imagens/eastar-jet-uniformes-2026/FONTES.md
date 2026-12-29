@@ -1,0 +1,1 @@
+- `news-p.v1.20261215.411f77a8055f40be95305a5b42953438_P1.jpg` · 1280x887px · [origem](https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.411f77a8055f40be95305a5b42953438_P1.jpg) · The Herald Business

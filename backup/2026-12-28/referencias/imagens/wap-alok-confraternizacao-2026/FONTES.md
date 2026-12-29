@@ -1,0 +1,1 @@
+- `p72991-m60967-16x9-1.jpg` · 1600x900px · [origem](https://livemarketing.com.br/wp-content/uploads/2026/12/p72991-m60967-16x9-1.jpg) · Live Marketing

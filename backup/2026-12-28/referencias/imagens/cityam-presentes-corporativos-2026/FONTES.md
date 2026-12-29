@@ -1,0 +1,1 @@
+- `Needi-christmas-2026-bestsellers-1.webp` · 1200x800px · [origem](https://www.cityam.com/wp-content/uploads/2026/12/Needi-christmas-2026-bestsellers-1.webp) · City AM

@@ -1,0 +1,4 @@
+- 07:43 Rodada de merch 28/12 concluída (41-rodada-2026-12-28.md): 11 achados com link e imagens, 5 concorrentes novos (Aliado Brindes, Stampare, Brand Sauce, HappySwag, SUGGLE) nos arquivos 10 e 11, leitura de 7 CEOs concorrentes no LinkedIn (só Renan Mentor com post novo), 4 insights no arquivo 15. Pendente: entrega do resumo ao Antônio e ao Bot - Conteúdo pelo parent.
+- 07:43 Rodada de merch 28/12 entregue ao Antônio e ao Bot - Conteúdo; nenhuma pendência
+- 08:34 Rodada LinkedIn diária (Hunter): 2 posts grupo A (Auxiliadora Predial, Dynamis Importadora), 1 sinal de compra (Panvel), 2 baixa prioridade; sem pedido de fornecedor. Arquivo referencias/posts-linkedin-diario/2026-12-28.md. Pendente: entrega ao Bot - Hunter pelo parent.
+- 08:35 Rodada diária do LinkedIn 28/12 (2026-12-28.md, 2 itens no Grupo A) entregue com prioridade ao Bot - Hunter; nenhuma pendência.
