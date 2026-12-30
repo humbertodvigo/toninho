@@ -1,0 +1,2 @@
+- 08:35 Rodada LinkedIn diária (somente leitura): 2 posts grupo A (Luciana Lumi/hospital Jundiaí; Mayara Santana/GTF), 3 sinais de compra, 1 baixa prioridade; nenhum pedido de fornecedor. Salvo em /workspace/referencias/posts-linkedin-diario/2026-12-29.md. Pendente: enviar ao Hunter para sugestões de abordagem (aprovação do Antônio).
+- 08:35 Rodada diária do LinkedIn 29/12 (2026-12-29.md, 2 itens no Grupo A) entregue com prioridade ao Bot - Hunter; nenhuma pendência.
