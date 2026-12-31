@@ -1,0 +1,2 @@
+- 08:26 Rodada diária LinkedIn (uniformes/brindes) salva em referencias/posts-linkedin-diario/2026-12-30.md: 0 itens grupo A, 2 sinais de compra (Gazin filial Moju/PA, ENDVALE filial Macaé/RJ), 1 baixa prioridade. Pendente: entrega ao Bot - Hunter via Gerente.
+- 08:27 Rodada diária do LinkedIn 30/12 (2026-12-30.md, sem itens no Grupo A) entregue ao Bot - Hunter sem prioridade; nenhuma pendência.

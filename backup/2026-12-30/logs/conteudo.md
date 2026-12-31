@@ -1,0 +1,1 @@
+- 08:47 Curadoria diária das pesquisas (30/12): só varredura de posts do LinkedIn, sem rodada nova do Pesquisador; nenhuma pauta forte, registrado em plano_v2/pautas_curadas.md (banco: loja de swag por pontos). Pendente: Antônio decidir São Silvestre e Karsten/Mega da Virada.
