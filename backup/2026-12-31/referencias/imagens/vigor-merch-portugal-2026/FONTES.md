@@ -1,0 +1,1 @@
+- `merchandising-da-vigor-leite-portugal-colecao-roupas.jpg` · 1600x900px · [origem](https://livemarketing.com.br/wp-content/uploads/2026/12/merchandising-da-vigor-leite-portugal-colecao-roupas.jpg) · Live Marketing, 30/12/2026, https://livemarketing.com.br/merchandising-da-vigor-leite-portugal-colecao-roupas

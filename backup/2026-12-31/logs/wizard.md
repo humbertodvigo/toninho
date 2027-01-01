@@ -1,0 +1,4 @@
+- 09:19 Verificação somente leitura do Gmail lojadawizard: nenhum e-mail desde 30/12/2026 17:20. Pendências: nenhuma.
+- 13:21 Verificação somente leitura do Gmail lojadawizard: nenhum e-mail desde 31/12/2026 09:18. Pendências: nenhuma.
+- 17:23 Verificação somente leitura do Gmail lojadawizard: nenhum e-mail desde 31/12/2026 13:21. Pendências: nenhuma.
+- 18:19 | Relatório leads campanha Black da Wizard: não concluído porque o WhatsApp Web segue na tela de QR desde 23/12 17:49 (sem novo aviso ao Antônio) | Pendente: reconexão do WhatsApp pelo Antônio e leitura desde 23/12 17:42

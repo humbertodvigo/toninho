@@ -1,0 +1,1 @@
+- `30120130_whatsapp-i_50dbe79b.jpg` · 1200x960px · [origem](https://jornaldobelem.com.br/images/noticias/162046/30120130_whatsapp-i_50dbe79b.jpg) · Jornal do Belém, 30/12/2026, https://jornaldobelem.com.br/noticia/162046/empresas-trocam-camiseta-de-brinde-por-uniforme-que-dura-mais-tempo

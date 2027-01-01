@@ -1,0 +1,1 @@
+- `brand-watch-29-december-2026.jpg` · 1200x675px · [origem](https://eqmint.com/wp-content/uploads/2026/12/brand-watch-29-december-2026.jpg) · EQMint, 29/12/2026, https://eqmint.com/brand-watch-29-december-2026/

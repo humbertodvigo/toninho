@@ -1,0 +1,4 @@
+- 07:35 Rodada merch 31/12: 6 achados (42-rodada-2026-12-31.md, imagens baixadas), 5 concorrentes novos nos arquivos 10 e 11 (ZIOL, Nocraft, SwagWear, Vektor, OnboardingKits.co.uk), 4 insights no 15. Pendente: posts dos CEOs concorrentes no LinkedIn (não lidos); envio ao Bot - Conteúdo via Gerente.
+- 07:36 Rodada de merch 31/12 (42-rodada-2026-12-31.md) entregue ao Antônio e ao Bot - Conteúdo; pendente: posts dos CEOs concorrentes no LinkedIn, não lidos nesta rodada.
+- 08:34 Rodada LinkedIn diária (Hunter): 22 termos, 2 itens A fracos (relacionamento 2027: Wilson Sons/Suprimentos, BAPS/Marketing), 2 sinais de compra (Plena Alimentos, Pullman Guarulhos), 4 baixa prioridade; salvo em referencias/posts-linkedin-diario/2026-12-31.md. Pendente: entrega ao Bot - Hunter via Gerente.
+- 08:34 Rodada diária do LinkedIn 31/12 (2026-12-31.md, 2 itens fracos no Grupo A) entregue com prioridade ao Bot - Hunter; nenhuma pendência.
