@@ -1,0 +1,1 @@
+- 08:50 | Curadoria diária (rodada 43): 3 pautas registradas em plano_v2/pautas_curadas.md (São Silvestre/Netshoes para o post de loja em evento de 12/01, Starbucks drops para o carrossel de 07/01, Promoview/IBS-CBS sujeita a contador). Sem aviso ao Antônio. Pendente: aprovação dos posts de janeiro.

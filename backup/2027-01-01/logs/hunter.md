@@ -1,0 +1,12 @@
+- 08:39 Fluxo A (exec 08:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Varredura de aceites nao feita. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 09:40 Fluxo A (exec 09:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 10:30 Rotina Respostas da prospecção: pre_check pediu checar a caixa. LinkedIn continua na tela de login, pedindo a senha. Parei sem tentar entrar e sem ler conversas. Nada enviado. Checagem não marcada. Sessão desconectada desde 31/12 09:58; falha de login já repetida nas checagens anteriores desta rotina.
+- 10:37 Fluxo A (exec 10:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 11:40 Fluxo A (exec 11:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 12:40 Fluxo A (exec 12:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Varredura de aceites nao feita. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 13:44 Fluxo A (exec 13:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 14:45 Fluxo A (exec 14:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 15:39 Fluxo A (exec 15:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 16:40 Fluxo A (exec 16:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Varredura de aceites nao feita. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 17:37 Fluxo A (exec 17:37): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Pendente: Antonio entrar de novo no LinkedIn (ja avisado em 31/12).
+- 18:38 Fluxo A (exec 18:37, ultima do dia): PARADA. LinkedIn continua na tela de login. Nada enviado. Convites hoje 0. Ofertas hoje 0. Varreduras de aceites nao feitas. Pendente: Antonio entrar de novo no LinkedIn. Resposta de Henrique Haupt segue sem decisao.

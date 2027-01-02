@@ -1,0 +1,1 @@
+- `dsc_0235-2-1.png` · 1200x971px · [origem](https://europeanbusinessmagazine.com/wp-content/uploads/2026/09/dsc_0235-2-1.png) · European Business Magazine, 14/09/2026: https://europeanbusinessmagazine.com/paris-based-atelier-box-launches-its-corporate-gifting-service-in-the-uk/

@@ -1,0 +1,4 @@
+- 07:35 Rodada merch 01/01/2027: 4 achados (43-rodada-2027-01-01.md, imagens baixadas), 5 concorrentes novos nos arquivos 10 e 11 (Atelier Box, LeBlank Corporativo, ShowMe, Ultra UniBr, TeePack), 4 insights no 15. Pendente: posts dos CEOs concorrentes no LinkedIn (não lidos); entrega ao Antônio e ao Bot - Conteúdo via Gerente.
+- 07:35 Rodada de merch 01/01/2027 (43-rodada-2027-01-01.md) entregue ao Antônio e ao Bot - Conteúdo; pendente: posts dos CEOs concorrentes no LinkedIn, não lidos nesta rodada nem na de 31/12.
+- 08:30 Rotina posts LinkedIn diário (Hunter): NÃO rodou — LinkedIn deslogado no navegador do box (tela de login pedindo senha). Pendente: Antônio entrar de novo no LinkedIn; relatório de 01/01 não gerado.
+- 08:30 Rodada diária do LinkedIn 01/01 não rodou (LinkedIn deslogado no navegador do box); Gerente avisado com prioridade para pedir novo login ao Antônio. Pendente: rodar de novo após o login.

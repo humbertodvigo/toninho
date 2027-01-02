@@ -1,0 +1,1 @@
+- `mercado-brand-experience-2027-promoview-seasons-painel.jpg` · 1600x931px · [origem](https://livemarketing.com.br/wp-content/uploads/2026/12/mercado-brand-experience-2027-promoview-seasons-painel.jpg) · Live Marketing, 07/12/2026 (foto Divulgação/Promoview): https://livemarketing.com.br/mercado-de-brand-experience-2027-promoview-seasons

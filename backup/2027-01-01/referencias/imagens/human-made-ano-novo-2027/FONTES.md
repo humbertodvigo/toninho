@@ -1,0 +1,1 @@
+- `1798702337115-20075819164b.jpg` · 1600x900px · [origem](https://www.stmagazine.net/media/images/1798702337115-20075819164b.jpg) · ST Magazine, 31/12/2026: https://www.stmagazine.net/en/human-made-new-year-sheep-2027
